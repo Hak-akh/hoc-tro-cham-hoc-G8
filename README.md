@@ -1,4 +1,4 @@
-# Ôn tập HK1 lớp 8 — From teachers with love
+# Ôn tập HK1 lớp 8 — Đề Thám School - From teachers with love
 
 Ứng dụng ôn tập cuối học kì 1 lớp 8 (React + Vite + Tailwind). Mỗi lần `git push` lên nhánh `main`, Vercel sẽ tự build và cập nhật link.
 

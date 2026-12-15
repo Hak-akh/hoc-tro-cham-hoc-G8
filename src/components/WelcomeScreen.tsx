@@ -78,7 +78,7 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({
             className="sketchnote-card flex flex-col justify-center p-6 sm:p-10 lg:col-span-6"
           >
             <p className="text-sm font-bold text-[#ff7c00]">
-              Bản quyền: From teachers with love · Bộ sách Kết nối tri thức
+              Bản quyền: Đề Thám School - From teachers with love · Bộ sách Kết nối tri thức
             </p>
 
             <h1 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-[#0a6962] [text-wrap:balance]">
@@ -175,7 +175,7 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({
       </main>
 
       <footer className="mx-auto w-full max-w-6xl px-4 py-4 text-center text-xs font-medium text-slate-500">
-        Ôn tập HK1 lớp 8 · Bản quyền: From teachers with love · Giáo trình Kết nối tri thức
+        Ôn tập HK1 lớp 8 · Bản quyền: Đề Thám School - From teachers with love · Giáo trình Kết nối tri thức
       </footer>
     </div>
   );

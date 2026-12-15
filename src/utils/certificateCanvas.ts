@@ -172,8 +172,14 @@ export async function downloadCertificatePng(cert: CertificateRecord): Promise<v
   ctx.fillText(`Ngày hoàn thành: ${cert.dateStr}`, width - 350, 880);
 
   ctx.fillStyle = '#0a6962';
-  ctx.font = '700 32px Quicksand, sans-serif';
-  ctx.fillText('Bản quyền: From teachers with love', width - 350, 940);
+  const copyrightText = 'Bản quyền: Đề Thám School - From teachers with love';
+  let copyrightSize = 32;
+  ctx.font = `700 ${copyrightSize}px Quicksand, sans-serif`;
+  while (ctx.measureText(copyrightText).width > 620 && copyrightSize > 18) {
+    copyrightSize -= 1;
+    ctx.font = `700 ${copyrightSize}px Quicksand, sans-serif`;
+  }
+  ctx.fillText(copyrightText, width - 350, 940);
 
   ctx.fillStyle = '#ff7c00';
   ctx.font = '600 22px Quicksand, sans-serif';

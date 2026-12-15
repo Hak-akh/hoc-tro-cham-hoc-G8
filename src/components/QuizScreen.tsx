@@ -256,7 +256,7 @@ export const QuizScreen: React.FC<QuizScreenProps> = ({
               {subject.name}
             </p>
             <p className="hidden sm:block text-xs text-slate-500 truncate">
-              Bản quyền: From teachers with love · Học sinh: {studentName}
+              Bản quyền: Đề Thám School - From teachers with love · Học sinh: {studentName}
             </p>
           </div>
 

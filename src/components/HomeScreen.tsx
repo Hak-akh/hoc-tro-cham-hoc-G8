@@ -179,7 +179,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               </div>
               <div>
                 <p className="text-xs sm:text-sm font-bold text-[#ff7c00]">
-                  Bản quyền: From teachers with love · Phòng ôn thi lớp 8
+                  Bản quyền: Đề Thám School - From teachers with love · Phòng ôn thi lớp 8
                 </p>
                 <h1 className="mt-1 text-2xl sm:text-3xl font-bold text-[#0a6962] [text-wrap:balance]">
                   Chào {studentName}, hôm nay mình chinh phục môn nào?
@@ -460,7 +460,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
                     <div className="flex items-center justify-between border-t border-slate-100 pt-3">
                       <span className="text-xs font-semibold text-slate-500">
-                        Bản quyền: From teachers with love
+                        Bản quyền: Đề Thám School - From teachers with love
                       </span>
                       <button
                         type="button"
@@ -483,7 +483,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
       </main>
 
       <footer className="mx-auto mt-auto w-full max-w-6xl border-t border-slate-200/70 px-4 py-5 text-center text-xs font-medium text-slate-500">
-        Ôn tập HK1 lớp 8 · Bản quyền: From teachers with love · Chúc {studentName} đạt điểm cao kì thi Cuối HK1!
+        Ôn tập HK1 lớp 8 · Bản quyền: Đề Thám School - From teachers with love · Chúc {studentName} đạt điểm cao kì thi Cuối HK1!
       </footer>
     </div>
   );

@@ -1,6 +1,6 @@
 {
   "name": "Ôn tập HK1 lớp 8 — Học trò chăm học Sketchnote",
-  "description": "Ứng dụng ôn tập kiểm tra cuối học kì 1 lớp 8 phong cách Sketchnote dễ thương cùng Học trò chăm học, bám sát 100% đề cương và bộ sách Kết nối tri thức. Bản quyền: From teachers with love.",
+  "description": "Ứng dụng ôn tập kiểm tra cuối học kì 1 lớp 8 phong cách Sketchnote dễ thương cùng Học trò chăm học, bám sát 100% đề cương và bộ sách Kết nối tri thức. Bản quyền: Đề Thám School - From teachers with love.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

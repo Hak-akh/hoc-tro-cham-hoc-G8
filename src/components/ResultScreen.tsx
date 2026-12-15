@@ -67,7 +67,7 @@ export const ResultScreen: React.FC<ResultScreenProps> = ({
           </div>
 
           <p className="mt-4 text-xs sm:text-sm font-bold text-[#ff7c00]">
-            {subject.name} · {sectionLabel} · Bản quyền: From teachers with love
+            {subject.name} · {sectionLabel} · Bản quyền: Đề Thám School - From teachers with love
           </p>
 
           <h1 className="mt-2 text-2xl sm:text-4xl font-bold text-[#0a6962] [text-wrap:balance]">
@@ -249,7 +249,7 @@ export const ResultScreen: React.FC<ResultScreenProps> = ({
                       Ngày hoàn thành: {certificate.dateStr}
                     </p>
                     <p className="mt-2 text-lg font-bold text-[#0a6962]">
-                      Bản quyền: From teachers with love
+                      Bản quyền: Đề Thám School - From teachers with love
                     </p>
                     <p className="text-xs font-semibold text-[#ff7c00]">
                       Xác nhận hoàn thành ôn tập HK1
